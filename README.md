@@ -1,5 +1,6 @@
 # 🌍 Open World – Multi-Biome Environment
 > A 3D open world built in Unity featuring multiple biomes, dynamic weather, a full day/night cycle, NPCs, and interactive world systems.
+> Assets sourced from the Unity Asset Store. All gameplay systems, terrain design, lighting, and scripting built by me.
 
 ---
 
