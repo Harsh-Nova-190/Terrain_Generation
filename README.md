@@ -140,8 +140,7 @@ All package dependencies are tracked in `Packages/manifest.json`. Key packages u
 
 ## 🎬 Demo
 
-> Video demos recorded during development are available in the repository's `/screenshots` folder or linked below.
-> *(Add your YouTube link here once uploaded)*
+https://youtu.be/zwZ-BxNDS6c?si=RaOOhz3gJbrL4Ohn
 
 ---
 
